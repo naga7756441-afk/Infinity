@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="SoundCloudX — SoundCloud as a real desktop app" width="100%">
+  <img src="banner.png" alt="Windows Visual Infinity" width="100%">
 </p>
 
 # Infinity Windows Visual
