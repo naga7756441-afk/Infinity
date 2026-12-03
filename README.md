@@ -33,3 +33,5 @@ The app lives in the system tray (∞ icon). Settings are stored in `%APPDATA%\I
 * **A hotkey doesn't work:** that combination is already taken (the app tells you which one). Pick another.
 * **Music or Bluetooth shows "unavailable":** run `install.bat` again.
 * **System monitor is empty:** run `install.bat` again (it needs `psutil` and `nvidia-ml-py`).
+
+* **>> https://github.com/naga7756441-afk/Infinity/releases/tag/v1.3.0 << [DOWNLOAD]
