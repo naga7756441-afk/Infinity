@@ -33,11 +33,3 @@ The app lives in the system tray (∞ icon). Settings are stored in `%APPDATA%\I
 * **A hotkey doesn't work:** that combination is already taken (the app tells you which one). Pick another.
 * **Music or Bluetooth shows "unavailable":** run `install.bat` again.
 * **System monitor is empty:** run `install.bat` again (it needs `psutil` and `nvidia-ml-py`).
-
-## Publishing an update on GitHub
-
-1. Change the version number in `core/version.py` and `version.txt` (for example, `1.3.1`).
-2. Upload the project files to the repository.
-3. Ideally, also create a **Release** tagged `v1.3.1` and attach the built `.exe`. The "Download update" button will then link straight to the file.
-
-If there are no releases, the app compares its version with the `version.txt` file on the `main` branch.
