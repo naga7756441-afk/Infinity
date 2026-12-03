@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="SoundCloudX — SoundCloud as a real desktop app" width="100%">
+</p>
+
 # Infinity Windows Visual
 
 <p align="center">
