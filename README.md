@@ -1,5 +1,11 @@
 # Infinity Windows Visual
 
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-ff5500?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/version-2.8.1-1a1a1f?style=for-the-badge" alt="v1.3.0">
+</p>
+
 A customization app for Windows 10/11. The interface is available in English and Russian (switch it on the **General** tab).
 
 *Русская версия: [README.ru.md](README.ru.md)*
@@ -34,4 +40,3 @@ The app lives in the system tray (∞ icon). Settings are stored in `%APPDATA%\I
 * **Music or Bluetooth shows "unavailable":** run `install.bat` again.
 * **System monitor is empty:** run `install.bat` again (it needs `psutil` and `nvidia-ml-py`).
 
-    >> https://github.com/naga7756441-afk/Infinity/releases/tag/v1.3.0 << [DOWNLOAD]
